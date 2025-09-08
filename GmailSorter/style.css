@@ -1,0 +1,9 @@
+/*
+  The new content.js uses Gmail's own classes for styling,
+  so we don't need most of our old CSS.
+  This small addition helps align our custom icon nicely.
+*/
+#my-custom-filter-button .nU {
+    font-size: 18px; /* Make the emoji icon slightly larger */
+    margin-top: -2px; /* Adjust vertical alignment */
+}
